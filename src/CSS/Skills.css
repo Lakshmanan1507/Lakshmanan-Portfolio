@@ -1,0 +1,114 @@
+.SkillAndCertificate {
+  display: flex;
+  flex-direction: column; /* Stack sections vertically */
+  gap: 2rem;
+  padding: 20px;
+  background-color: #2C3A47; /* Main container background */
+  font-family: Arial, sans-serif;
+}
+
+/* Section base style */
+.Skills,
+.Soft_Skills,
+.Certificate {
+  width: 100%;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover animation for all sections */
+.Skills:hover,
+.Soft_Skills:hover,
+.Certificate:hover {
+  transform: scale(1.02);
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* Section background colors */
+.Skills {
+  background-color: #535c68; /* Light gray */
+}
+
+.Soft_Skills {
+  background-color: #ffeaa7; /* Light yellow */
+}
+
+.Certificate {
+  background-color: #dff9fb; /* Light blue */
+}
+
+/* Headings */
+.Skills h2,
+.Soft_Skills h2,
+.Certificate h2 {
+  margin-bottom: 15px;
+  color: #2d3436;
+}
+
+/* Remove default list styles */
+.Skills ul,
+.Soft_Skills ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Style list items */
+.Skills li,
+.Soft_Skills li {
+  margin: 8px 0;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+/* ✅ Custom bullet points ONLY for Soft Skills and Tools & Technologies */
+.Soft_Skills li::before {
+  content: "✔️"; /* Check mark */
+  margin-right: 8px;
+}
+
+.Skills h3 + ul li::before {
+  content: "⚙️"; /* Gear symbol */
+  margin-right: 8px;
+}
+
+/* Certificates Grid - 3 columns */
+.Certificate {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.Certificate h2 {
+  grid-column: 1 / -1;
+}
+
+/* Certificates image styling */
+.Certificate img {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Hover animation for certificate images */
+.Certificate img:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive grid */
+@media (max-width: 768px) {
+  .Certificate {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .Certificate {
+    grid-template-columns: 1fr;
+  }
+}

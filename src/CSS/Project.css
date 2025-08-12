@@ -1,0 +1,86 @@
+/* =========================
+   Global Styles
+   ========================= */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1b1f24;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+.Project_Container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+/* =========================
+   Project Card Styling
+   ========================= */
+.Project_Container > div {
+  background: #2C3A47;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.Project_Container > div:hover {
+  transform: translateY(-4px);
+  background-color: #34495e;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+}
+
+/* =========================
+   Headings
+   ========================= */
+.Project_Container h2 {
+  font-size: 1.6rem;
+  color: #4db8ff;
+  margin-bottom: 10px;
+}
+
+.Project_Container h3 {
+  font-size: 1.2rem;
+  color: #a0c4ff;
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+/* =========================
+   Paragraphs and Lists
+   ========================= */
+.Project_Container p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.Project_Container ul {
+  padding-left: 20px;
+  margin: 12px 0 20px 0;
+}
+
+.Project_Container li {
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+/* =========================
+   Responsive Layout
+   ========================= */
+@media (min-width: 768px) {
+  .Project_Container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .Project_Container {
+    grid-template-columns: 1fr 1fr;
+  }
+}

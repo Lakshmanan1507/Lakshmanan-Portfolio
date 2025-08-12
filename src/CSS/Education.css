@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+.detail-container {
+    display: flex;
+    flex-direction: column;
+    background-color: #3e4e5a;
+    padding: 20px;
+    margin: 20px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    gap: 30px;
+}
+
+.education-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #4c5d6a;
+    padding: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.education-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+
+.education-item img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.education-text {
+    flex: 1;
+}
+
+.education-text h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.education-text h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #d1d1d1;
+    margin-bottom: 5px;
+}
+
+.education-text h4 {
+    font-size: 14px;
+    color: #ffdb6e;
+    margin-bottom: 5px;
+}
+
+.education-text p {
+    font-size: 14px;
+    color: #b5b5b5;
+}
+
+/* 📱 Media Query for Small Screens */
+@media (max-width: 768px) {
+    .education-item {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .education-item img {
+        margin-bottom: 10px;
+    }
+
+    .education-text {
+        text-align: center;
+    }
+}
